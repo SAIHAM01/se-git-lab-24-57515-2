@@ -1,0 +1,18 @@
+
+Card Serial: T-01
+
+Title: Member Login
+
+User Story:
+As a registered member,
+I want to log in using my username and password,
+So that I can securely access my account.
+
+Acceptance Criteria:
+- Members can enter their username.
+- Members can enter their password.
+- The system verifies the username and password.
+- Members can log in with valid credentials.
+- An error message appears when credentials are incorrect.
+- Passwords are not displayed as plain text.
+
