@@ -1,0 +1,19 @@
+
+Card Serial: T-02
+
+Title: User Registration
+
+User Story:
+As a new user,
+I want to create an account using my personal information,
+So that I can access the features of the system.
+
+Acceptance Criteria:
+- Users can enter their full name.
+- Users can enter a unique username.
+- Users can provide a valid email address.
+- Users can create a password.
+- The system validates all required information.
+- The system prevents duplicate usernames.
+- A success message appears after successful registration.
+- An error message appears if registration fails.
